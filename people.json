@@ -1,5 +1,6 @@
 {
   "from": "",
+  "baseUrl": "https://team-christmas.vercel.app",
   "people": [
     {
       "id": "mengty-lim",
