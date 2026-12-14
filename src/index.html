@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Merry Christmas & Thank You</title>
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Playfair+Display:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- 1. Stage with the thank-you message -->
+  <section id="stage" class="scene">
+    <div class="bokeh" id="bokeh"></div>
+    <div class="vignette"></div>
+    <div class="decor" id="decor">
+      <div class="ground"></div>
+      <div class="tree t3"></div>
+      <div class="tree t1"></div>
+      <div class="tree t2"></div>
+      <div class="snowman">
+        <svg viewBox="0 0 120 160" aria-hidden="true">
+          <ellipse cx="60" cy="155" rx="46" ry="6" fill="rgba(0,0,0,.12)"/>
+          <circle cx="60" cy="118" r="38" fill="#fdfdfd" stroke="#dfe8f1" stroke-width="2"/>
+          <circle cx="60" cy="62" r="28" fill="#fdfdfd" stroke="#dfe8f1" stroke-width="2"/>
+          <rect x="38" y="78" width="44" height="10" rx="5" fill="#c0182a"/><rect x="66" y="82" width="10" height="26" rx="4" fill="#a3101f"/>
+          <circle cx="51" cy="57" r="3" fill="#2b2b2b"/><circle cx="69" cy="57" r="3" fill="#2b2b2b"/>
+          <path d="M60 63 L80 68 L60 69 Z" fill="#f08a24"/>
+          <path d="M50 72 Q60 78 70 72" stroke="#2b2b2b" stroke-width="2" fill="none" stroke-linecap="round"/>
+          <circle cx="60" cy="104" r="3.5" fill="#2b2b2b"/><circle cx="60" cy="120" r="3.5" fill="#2b2b2b"/><circle cx="60" cy="136" r="3.5" fill="#2b2b2b"/>
+          <rect x="40" y="28" width="40" height="8" rx="2" fill="#1f1f1f"/><rect x="46" y="4" width="28" height="26" rx="3" fill="#1f1f1f"/><rect x="46" y="22" width="28" height="5" fill="#c0182a"/>
+          <path d="M26 104 L4 84 M33 112 L10 100" stroke="#6b4226" stroke-width="3" stroke-linecap="round"/>
+          <path d="M94 104 L116 84 M87 112 L110 100" stroke="#6b4226" stroke-width="3" stroke-linecap="round"/>
+        </svg>
+      </div>
+      <div class="gifts g1"><span class="gift-tag">Open me! 🎁</span></div>
+      <div class="gifts g2"></div>
+    </div>
+    <div class="lights" id="lights"></div>
+    <div class="message" id="message">
+      <span class="corner tl">❦</span><span class="corner tr">❦</span>
+      <span class="corner bl">❦</span><span class="corner br">❦</span>
+      <!-- Portrait: build.js embeds photo.jpg / photo.png from the project folder -->
+      <div class="portrait reveal" style="--d:.25s">
+        <div class="pic" id="pic">
+          <img id="photo" src="__PHOTO_SRC__" alt="{{MANAGEMENT_NAME}}">
+        </div>
+        <svg class="holly" viewBox="0 0 120 60" aria-hidden="true">
+        <path d="M58 34 C40 10 18 14 6 22 C14 24 16 30 12 36 C22 34 26 40 24 46 C36 38 48 42 58 34Z" fill="#1f6b3f"/>
+        <path d="M62 34 C80 10 102 14 114 22 C106 24 104 30 108 36 C98 34 94 40 96 46 C84 38 72 42 62 34Z" fill="#2a7d4b"/>
+        <path d="M58 34 C42 26 26 24 12 26 M62 34 C78 26 94 24 108 26" stroke="#145530" stroke-width="1.2" fill="none"/>
+        <circle cx="52" cy="38" r="7" fill="#c0182a"/><circle cx="66" cy="38" r="7" fill="#d11f31"/><circle cx="59" cy="28" r="7" fill="#b3101f"/>
+        <circle cx="50" cy="36" r="2" fill="#fff" opacity=".6"/><circle cx="64" cy="36" r="2" fill="#fff" opacity=".6"/><circle cx="57" cy="26" r="2" fill="#fff" opacity=".6"/>
+      </svg>
+      </div>
+      <div class="to reveal" style="--d:.4s">Dear</div>
+      <div class="name reveal" data-text="{{MANAGEMENT_NAME}}" style="--d:.5s">{{MANAGEMENT_NAME}}</div><br>
+      <div class="role reveal" style="--d:.85s"><span>{{ROLE}}</span></div>
+      <p class="reveal" style="--d:1.1s">{{MESSAGE}}</p>
+      <p class="wish reveal" style="--d:1.25s">
+        May this festive season bring you and your loved ones joy, peace and good health,
+        and may the year ahead be filled with happiness and continued success.
+      </p>
+      <div class="divider reveal" style="--d:1.4s">✦</div>
+      <h1 class="reveal" style="--d:1.45s">Thank You</h1>
+      <div class="greeting reveal" style="--d:1.85s">Merry Christmas &amp; Happy New Year</div>
+      <div class="from reveal" style="--d:2s">With sincere gratitude and warmest wishes,<strong>{{FROM_NAME}}</strong></div>
+      <div class="seal">✦</div>
+      <span class="glint" style="top:9%;left:7%;animation-delay:3.6s"></span>
+      <span class="glint" style="top:14%;right:9%;animation-delay:4.8s"></span>
+      <span class="glint" style="bottom:22%;left:5%;animation-delay:5.5s"></span>
+      <span class="glint" style="bottom:12%;right:6%;animation-delay:4.2s"></span>
+    </div>
+    <div class="credit">Developed by <a href="https://kimlongkun.dev" target="_blank" rel="noopener">Kimlong KUN</a>
+      <button class="donate" id="donateBtn" type="button" aria-haspopup="dialog">🎁 Send a gift to the developer</button></div>
+  </section>
+
+  <!-- 2. Winter sky with the reindeer running left to right -->
+  <section id="sky" class="scene">
+    <div class="hohoho" id="hohoho">Ho Ho Ho!</div>
+    <div id="trail"><div class="banner"><div class="rope"></div><div class="ribbon"><div class="merry" id="merry"><span class="txt">Merry Christmas</span><small>&amp; Happy New Year</small></div></div></div></div>
+    <div id="runner"><div class="flip"><div id="lottie" style="width:100%;height:100%"></div><div class="patch"></div></div></div>
+    <div class="hills"></div>
+  </section>
+
+  <!-- Best Wishes paper, revealed from a gift box -->
+  <div class="bw-modal" id="bwModal" hidden role="dialog" aria-modal="true" aria-labelledby="bwTitle">
+    <div class="bw-paper" id="bwPaper">
+      <svg class="bw-bow" viewBox="0 0 120 70" aria-hidden="true">
+        <path d="M60 34 C38 4 8 6 10 30 C12 50 40 46 60 34Z" fill="#c0182a"/><path d="M60 34 C82 4 112 6 110 30 C108 50 80 46 60 34Z" fill="#a3101f"/>
+        <path d="M60 34 C44 22 26 18 18 26 M60 34 C76 22 94 18 102 26" stroke="rgba(255,255,255,.35)" stroke-width="2" fill="none"/>
+        <path d="M54 38 L40 68 L50 64 L56 70 Z" fill="#a3101f"/><path d="M66 38 L80 68 L70 64 L64 70 Z" fill="#8e0d1a"/>
+        <circle cx="60" cy="35" r="9" fill="#d11f31"/><circle cx="57" cy="32" r="3" fill="#fff" opacity=".35"/>
+      </svg>
+      <button class="bw-close" id="bwClose" type="button" aria-label="Close">×</button>
+      <div class="bw-eyebrow bw-in" style="--d:.35s">Gift <span id="bwNum">1</span> of 6 · A gift for you</div>
+      <h2 class="bw-title bw-in" id="bwTitle" style="--d:.45s">Best Wishes</h2>
+      <div class="bw-for bw-in" style="--d:.6s">specially for <strong>{{MANAGEMENT_NAME}}</strong></div>
+      <div class="bw-wish bw-in" style="--d:.8s">
+        <span class="bw-ic" id="bwIcon">❤️</span>
+        <h3 id="bwName">Good Health</h3>
+        <p id="bwText"></p>
+      </div>
+      <div class="bw-donate bw-in" id="bwDonate" style="--d:.95s">Donate $5 to the developer to make this wish come true. <button type="button" id="bwDonateBtn">→ Donate</button></div>
+      <div class="bw-all bw-in" id="bwAll" style="--d:1.1s" hidden>You have opened all six gifts. Wishing you a wonderful <span class="bw-year-num"></span>! 🎉</div>
+      <div class="bw-sign bw-in" style="--d:1.15s">Happy New Year <span class="bw-year-num"></span>!</div>
+      <button class="bw-done bw-in" id="bwDone" type="button" style="--d:1.3s">Close with a smile ✦</button>
+    </div>
+  </div>
+
+  <!-- Donation QR (build.js embeds donate-qr.png / .jpg from the project folder) -->
+  <div class="qr-modal" id="qrModal" hidden role="dialog" aria-modal="true" aria-labelledby="qrTitle">
+    <div class="qr-card">
+      <button class="qr-close" id="qrClose" type="button" aria-label="Close">×</button>
+      <div class="qr-title" id="qrTitle">Send a Christmas gift 🎁</div>
+      <img id="qrImg" src="__DONATE_QR_SRC__" alt="Bank QR code for sending a gift to the developer">
+      <p>Scan with your banking app to send a gift to the developer. Thank you and Merry Christmas! ♥</p>
+    </div>
+  </div>
+
+  <canvas id="snow"></canvas>
+  <button id="replay">↻ Replay</button>
+
+<script>/*__LOTTIE_LIB__*/</script>
+<script src="card.js"></script>
+</body>
+</html>

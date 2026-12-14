@@ -1,0 +1,47 @@
+{
+  "from": "",
+  "people": [
+    {
+      "id": "mengty-lim",
+      "slug": "1AwJXv4xIiR_",
+      "name": "Mengty LIM",
+      "role": "Odoo ERP Team Leader",
+      "message": "Thank you for leading our Odoo ERP team with patience, clarity and care throughout this year. Your guidance and daily support have helped every one of us grow and deliver our best work."
+    },
+    {
+      "id": "namchhoen-veng",
+      "slug": "q_1o8dkS6eea",
+      "name": "Namchhoen VENG",
+      "role": "Project Owner / Manager of Fueni",
+      "message": "Thank you for your trust and your clear direction on the Fueni project this year. Your leadership and support have guided our team through every challenge and made each milestone possible."
+    },
+    {
+      "id": "chamrong-thor",
+      "slug": "e9gwikw9Cej6",
+      "name": "Chamrong THOR",
+      "role": "Odoo ERP Project Manager",
+      "message": "Thank you for planning and steering our Odoo ERP projects so well this year. Your organisation, guidance and steady support have kept our team focused and helped us deliver with confidence."
+    },
+    {
+      "id": "both-chan",
+      "slug": "fb9OmqGo9_cJ",
+      "name": "Both CHAN",
+      "role": "Quality Assurance",
+      "message": "Thank you for your sharp eye and your dedication to quality throughout this year. Your careful testing and helpful feedback have made our work stronger and given our clients confidence in every release."
+    },
+    {
+      "id": "porhong-keat",
+      "slug": "k3fxfwx2Xa5S",
+      "name": "Porhong KEAT",
+      "role": "Odoo ERP Project Owner",
+      "message": "Thank you for your vision and your trust in our team as owner of the Odoo ERP project. Your support and direction have given our work a clear purpose and made this year's achievements possible."
+    },
+    {
+      "id": "songchay-ear",
+      "name": "Songchay EAR",
+      "role": "Former Backup Team Leader of Fueni",
+      "message": "Thank you for supporting our Fueni team as backup team leader. Your guidance and your readiness to step in whenever we needed you kept us on track, and we are truly grateful for everything you have done for the team.",
+      "slug": "KNATAlYeppuT"
+    }
+  ]
+}
